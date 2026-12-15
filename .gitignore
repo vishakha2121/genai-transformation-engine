@@ -51131,35 +51131,3 @@ pnpm-debug.log*
 
 # Frontend Build
 frontend/dist/
-frontend/build/
-frontend/.vite/
-
-# ==========================================
-# IDE & OS Files
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-
-# ==========================================
-# Logs & Exports
-# ==========================================
-*.log
-logs/
-backend/logs/
-backend/data/exports/*
-!backend/data/exports/.gitkeep
-
-# ==========================================
-# Testing
-# ==========================================
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-.nox/
-
-# ==========================================
