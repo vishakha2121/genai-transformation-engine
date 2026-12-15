@@ -50508,5 +50508,3 @@ backend/.venv/
 
 # Environment Variables (Secret Keys)
 .env
-.env.local
-.env.development
